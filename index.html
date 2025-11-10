@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAU Marketing AI | Use Case Advisor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="header-title">
+                TAU MARKETING AI |
+                <span class="highlight-green">USE CASE ADVISOR</span>
+            </h1>
+            <p class="header-subtitle">CFO-Grade Marketing Business Case Generator</p>
+        </div>
+    </header>
+
+    <!-- API Key Section -->
+    <section class="api-section">
+        <div class="container">
+            <div class="api-key-container">
+                <label for="apiKey" class="api-label">OpenAI API Key</label>
+                <div class="api-input-group">
+                    <input
+                        type="password"
+                        id="apiKey"
+                        class="api-input"
+                        placeholder="sk-..."
+                        autocomplete="off"
+                    />
+                    <button id="toggleApiKey" class="btn-secondary" title="Show/Hide Key">
+                        👁️
+                    </button>
+                    <button id="saveApiKey" class="btn-primary">Save Key</button>
+                    <button id="clearApiKey" class="btn-secondary">Clear Key</button>
+                </div>
+                <p class="api-notice">
+                    🔒 Your API key is stored locally in your browser and never shared.
+                </p>
+                <div id="apiKeyStatus" class="status-message"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <div class="container">
+            <div class="content-grid">
+                <!-- Left Sidebar: Optional Inputs -->
+                <aside class="sidebar">
+                    <div class="card">
+                        <h2 class="card-title">Optional Inputs</h2>
+                        <p class="card-description">
+                            Fill in these fields to improve report accuracy, or leave blank and use the chat.
+                        </p>
+
+                        <form id="optionalInputsForm" class="input-form">
+                            <!-- AI Adoption Maturity -->
+                            <div class="form-group">
+                                <label for="aiMaturity">AI Adoption (Maturity)</label>
+                                <select id="aiMaturity" class="form-select">
+                                    <option value="">-- Select or type custom --</option>
+                                    <option value="1">1 - Dabbling</option>
+                                    <option value="2">2 - A few pilots</option>
+                                    <option value="3">3 - Multiple live cases</option>
+                                    <option value="4">4 - Integrated in workflows</option>
+                                    <option value="5">5 - Scaled with governance</option>
+                                </select>
+                                <input type="text" id="aiMaturityCustom" class="form-input-sm" placeholder="Or type custom value...">
+                            </div>
+
+                            <!-- Operating Model -->
+                            <div class="form-group">
+                                <label for="operatingModel">Operating Model</label>
+                                <select id="operatingModel" class="form-select">
+                                    <option value="">-- Select --</option>
+                                    <option value="In-house">In-house</option>
+                                    <option value="Agency">Agency</option>
+                                    <option value="Hybrid">Hybrid</option>
+                                </select>
+                                <input type="text" id="operatingModelCustom" class="form-input-sm" placeholder="Or type custom...">
+                            </div>
+
+                            <!-- Markets Served -->
+                            <div class="form-group">
+                                <label for="markets">Markets Served</label>
+                                <select id="markets" class="form-select">
+                                    <option value="">-- Select --</option>
+                                    <option value="1">1</option>
+                                    <option value="2-5">2–5</option>
+                                    <option value="6-15">6–15</option>
+                                    <option value="16+">16+</option>
+                                </select>
+                                <input type="text" id="marketsCustom" class="form-input-sm" placeholder="Or type custom...">
+                            </div>
+
+                            <!-- Compliance Level -->
+                            <div class="form-group">
+                                <label for="compliance">Compliance Level</label>
+                                <select id="compliance" class="form-select">
+                                    <option value="">-- Select --</option>
+                                    <option value="Standard">Standard</option>
+                                    <option value="High-risk">High-risk (Finance, Healthcare, etc.)</option>
+                                </select>
+                            </div>
+
+                            <!-- Category -->
+                            <div class="form-group">
+                                <label for="category">Category</label>
+                                <select id="category" class="form-select">
+                                    <option value="">-- Select --</option>
+                                    <option value="B2C">B2C</option>
+                                    <option value="B2B">B2B</option>
+                                    <option value="CPG">CPG</option>
+                                    <option value="eCommerce">eCommerce</option>
+                                    <option value="Services">Services</option>
+                                    <option value="Marketplace">Marketplace</option>
+                                </select>
+                                <input type="text" id="categoryCustom" class="form-input-sm" placeholder="Or type custom...">
+                            </div>
+
+                            <!-- Marketing Budget -->
+                            <div class="form-group">
+                                <label for="budget">Annual Marketing Budget ($)</label>
+                                <input type="text" id="budget" class="form-input" placeholder="e.g., 5000000">
+                            </div>
+
+                            <!-- Team Size -->
+                            <div class="form-group">
+                                <label for="teamSize">Team Size</label>
+                                <input type="text" id="teamSize" class="form-input" placeholder="e.g., 40 (Media 10, Creative 10, CRM 5...)">
+                            </div>
+
+                            <!-- 1P Data Strength -->
+                            <div class="form-group">
+                                <label for="dataStrength">1P Data Strength</label>
+                                <select id="dataStrength" class="form-select">
+                                    <option value="">-- Select --</option>
+                                    <option value="Strong">Strong</option>
+                                    <option value="OK">OK</option>
+                                    <option value="Weak">Weak</option>
+                                </select>
+                            </div>
+
+                            <!-- CDP in Place -->
+                            <div class="form-group">
+                                <label for="cdp">CDP in Place</label>
+                                <select id="cdp" class="form-select">
+                                    <option value="">-- Select --</option>
+                                    <option value="Yes">Yes</option>
+                                    <option value="No">No</option>
+                                </select>
+                            </div>
+
+                            <!-- Primary KPIs -->
+                            <div class="form-group">
+                                <label for="kpis">Primary KPIs (comma-separated)</label>
+                                <input type="text" id="kpis" class="form-input" placeholder="e.g., Revenue, CAC/LTV, Margin">
+                            </div>
+
+                            <!-- Channel Mix -->
+                            <div class="form-group">
+                                <label for="channelMix">Channel Mix (% spend)</label>
+                                <textarea id="channelMix" class="form-textarea" rows="3" placeholder="e.g., Search: 30%, Social: 25%, Programmatic: 20%..."></textarea>
+                            </div>
+
+                            <button type="button" id="clearForm" class="btn-secondary btn-block">Clear All Inputs</button>
+                        </form>
+                    </div>
+                </aside>
+
+                <!-- Right Side: Chat & Report -->
+                <div class="main-area">
+                    <!-- Chat Section -->
+                    <div class="card chat-card">
+                        <h2 class="card-title">
+                            <span class="highlight-teal">Interactive Chat</span>
+                        </h2>
+                        <p class="card-description">
+                            Start a conversation to generate your business case. The AI will ask clarifying questions or generate your report when ready.
+                        </p>
+
+                        <div id="chatContainer" class="chat-container">
+                            <div id="chatMessages" class="chat-messages">
+                                <div class="chat-message bot-message">
+                                    <div class="message-content">
+                                        <p><strong>TAU Advisor:</strong></p>
+                                        <p>Welcome! I'm here to help you generate a CFO-ready business case for AI adoption in marketing.</p>
+                                        <p>You can:</p>
+                                        <ul>
+                                            <li>Fill in the optional inputs on the left</li>
+                                            <li>Type your information directly here</li>
+                                            <li>Or just tell me about your company and I'll ask questions</li>
+                                        </ul>
+                                        <p>Let's get started! What would you like to know about AI marketing use cases?</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="chat-input-area">
+                                <textarea
+                                    id="chatInput"
+                                    class="chat-input"
+                                    rows="3"
+                                    placeholder="Type your message here... (e.g., 'I run a $5M B2C eCommerce brand with 20 people')"
+                                ></textarea>
+                                <button id="sendMessage" class="btn-primary btn-send">
+                                    Send Message
+                                </button>
+                            </div>
+
+                            <div id="chatStatus" class="chat-status"></div>
+                        </div>
+                    </div>
+
+                    <!-- Report Section (Initially Hidden) -->
+                    <div id="reportSection" class="card report-card" style="display: none;">
+                        <div class="report-header">
+                            <h2 class="card-title">
+                                <span class="highlight-green">Generated Report</span>
+                            </h2>
+                            <button id="exportPDF" class="btn-primary">
+                                📄 Export as PDF
+                            </button>
+                        </div>
+
+                        <div id="reportContent" class="report-content">
+                            <!-- Report will be dynamically rendered here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 TAU Marketing AI. All rights reserved.</p>
+            <p class="footer-disclaimer">
+                These figures are directional estimates. Contact TAU for a full review.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="knowledge.js"></script>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

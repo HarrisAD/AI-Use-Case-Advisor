@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dell | AI Marketing Transformation — Continuous Slides (Focused $2M Plan)</title>
+  <style>
+    :root{
+      --ink:#11131a;        /* page bg */
+      --panel:#181c2e;      /* slide bg */
+      --frame:#1b1f3b;      /* border */
+      --line:#2a2f50;       /* table header */
+      --muted:#9aa3af;      /* muted text */
+      --accent:#2fd6b4;     /* TAU accent */
+      --white:#ffffff;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:var(--ink);color:var(--white);font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif}
+
+    /* Slide-as-tile layout (continuous scroll) */
+    .slide{
+      width:90vw;                 /* scaled, responsive */
+      height:50.625vw;            /* keep 16:9 (9/16=0.5625) */
+      max-width:1728px;           /* ~90% of 1920 */
+      max-height:972px;           /* ~90% of 1080 */
+      margin:40px auto;           /* space between slides */
+      background:var(--panel);
+      border:30px solid var(--frame);
+      border-radius:12px;
+      display:flex;flex-direction:column;justify-content:center;align-items:center;
+      position:relative;
+      padding:56px 64px;          /* generous inner padding */
+      text-align:left;
+      box-shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+
+    /* Header + logo */
+    .slide h1,.slide h2{margin:0 0 12px;line-height:1.15}
+    .slide h1{font-size:64px;font-weight:800;letter-spacing:.2px;text-align:center}
+    .slide h2{font-size:42px;font-weight:800;letter-spacing:.2px}
+    .eyebrow{font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+    .tau-logo{position:absolute;top:24px;right:32px;width:160px;height:auto;opacity:.95}
+
+    /* Body copy */
+    p{font-size:20px;max-width:1200px;margin:10px 0}
+    .lead{font-size:26px;max-width:1200px}
+    ul{padding-left:22px;margin:10px 0;max-width:1200px}
+    li{font-size:20px;margin:6px 0}
+
+    /* KPI chips */
+    .kpis{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;max-width:1220px;margin-top:12px}
+    .kpi{grid-column:span 3;background:#0f1222;border:1px solid #2a2f50;border-radius:12px;padding:14px 16px}
+    .kpi .label{font-size:12px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
+    .kpi .value{font-size:34px;font-weight:800;margin-top:4px}
+    .kpi .note{font-size:12px;color:#cbd5e1;margin-top:6px}
+    @media(max-width:1100px){.kpi{grid-column:span 6}}
+
+    /* Two-column content */
+    .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:1220px;width:100%}
+    .card{background:#0f1222;border:1px solid #2a2f50;border-radius:12px;padding:16px}
+    .card h3{margin:0 0 10px;font-size:22px}
+
+    /* Table styling */
+    table{width:100%;max-width:1220px;border-collapse:separate;border-spacing:0 8px;margin:8px 0}
+    th{background:var(--line);color:#fff;text-transform:uppercase;letter-spacing:.12em;font-size:12px;padding:10px;border:0}
+    td{background:#0f1222;border:1px solid #2a2f50;padding:12px;font-size:18px}
+    tr td:first-child{border-radius:10px 0 0 10px}
+    tr td:last-child{border-radius:0 10px 10px 0}
+
+    /* Tags / pills */
+    .pill{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:4px 10px;font-size:12px;margin-right:8px}
+
+    /* Slide footer */
+    .foot{position:absolute;bottom:18px;left:32px;font-size:12px;color:var(--muted)}
+    .num{position:absolute;bottom:18px;right:32px;font-size:12px;color:var(--muted)}
+
+    /* Accent list */
+    .bullets li::marker{color:var(--accent)}
+
+  </style>
+</head>
+<body>
+
+  <!-- 1. Cover -->
+  <section class="slide" id="s1">
+    <img class="tau-logo" alt="TAU Marketing Solutions" src="https://taums.ai/wp-content/uploads/2024/08/TAU_Logo-1.png" />
+    <div class="eyebrow">Dell Technologies · In‑Housed Digital</div>
+    <h1>AI‑Driven Marketing Transformation</h1>
+    <p class="lead" style="text-align:center">Year‑1 focus on <strong>Search</strong>, <strong>Social</strong>, <strong>Reporting</strong> & <strong>CRM</strong> — delivering governed performance at global scale.</p>
+    <div class="kpis" aria-label="Headline KPIs">
+      <div class="kpi"><div class="label">Recognized Value (Y1 · Base)</div><div class="value">$58M</div><div class="note">After realization & overlap controls</div></div>
+      <div class="kpi"><div class="label">Total Hours Saved (Y1)</div><div class="value">190,000</div><div class="note">250 impacted FTEs; execution capacity in core channels</div></div>
+      <div class="kpi"><div class="label">Payback</div><div class="value">&lt; 1 month</div><div class="note">Year‑1 enablement cost: $2M</div></div>
+      <div class="kpi"><div class="label">3‑Year NPV (10%)</div><div class="value">$205M</div><div class="note">Realization ramps 0.50→0.70→0.90</div></div>
+    </div>
+    <div class="foot">Prepared by TAU Marketing AI | Use Case Advisor</div><div class="num">1</div>
+  </section>
+
+  <!-- 2. Executive intent & scope -->
+  <section class="slide" id="s2">
+    <img class="tau-logo" alt="TAU" src="https://taums.ai/wp-content/uploads/2024/08/TAU_Logo-1.png" />
+    <div class="eyebrow">Purpose & Scope</div>
+    <h2>What this program will deliver in 12 months</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>North‑Star Outcomes</h3>
+        <ul class="bullets">
+          <li><strong>Revenue growth</strong> via channel uplifts: Search (+15%), Social (+12%) recognized in Y1.</li>
+          <li><strong>Capacity at lower cost:</strong> ~190k hours saved across Media, Creative (ads), CRM & Analytics.</li>
+          <li><strong>Faster cycles:</strong> 30–60% compression in trafficking, reporting & creative refresh.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Scope & Guardrails</h3>
+        <ul class="bullets">
+          <li><span class="pill">In‑scope</span> Search, Social, Reporting/Attribution, CRM (email/journeys).</li>
+          <li><span class="pill">Out‑of‑scope Y1</span> Programmatic/CTV global scale (pilot later); full MMM build.</li>
+          <li><span class="pill">Controls</span> Uplift ≤40%/pillar; portfolio cap 25%; realization Y1=0.50 → Y3=0.90.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot">Marketing org ≈500 FTE; 250 impacted by this program. Strong 1P data & live CDP.</div><div class="num">2</div>
+  </section>
+
+  <!-- 3. Why AI is essential at global scale -->
+  <section class="slide" id="s3">
+    <img class="tau-logo" alt="TAU" src="https://taums.ai/wp-content/uploads/2024/08/TAU_Logo-1.png" />
+    <div class="eyebrow">Global Scale</div>
+    <h2>100 markets → raise the floor, raise the ceiling</h2>
+    <ul class="bullets" style="max-width:1220px">
+      <li><strong>Consistency at scale:</strong> AI‑standardised playbooks, prompts and QA keep output quality consistent across large teams.</li>
+      <li><strong>Market diagnostics:</strong> Automated variance analysis pinpoints <em>why</em> a market over/under‑performs (creative fatigue, query gaps, budget pacing, CRM cadence).</li>
+      <li><strong>Learning loops:</strong> Best‑performing markets are codified and pushed as templates; under‑performers get prescriptive fixes.</li>
+      <li><strong>Decision velocity:</strong> Weekly budget re‑allocation driven by unified insights → more shots on goal per dollar.</li>
+    </ul>
+    <p class="lead">Without AI, keeping standards across 100 markets and hundreds of staff is brittle; AI <em>raises the floor</em> (minimum quality) and <em>raises the ceiling</em> (top‑end performance).</p>
+    <div class="num">3</div>
+  </section>
+
+  <!-- 4. Value architecture -->
+  <section class="slide" id="s4">
+    <img class="tau-logo" alt="TAU" src="https://taums.ai/wp-content/uploads/2024/08/TAU_Logo-1.png" />
+    <div class="eyebrow">Value Architecture</div>
+    <h2>Where value comes from — TAU 6×5</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>Channels / Functions (Y1)</h3>
+        <ul class="bullets">
+          <li>Search (account structure, bidding, query mining, creative rotation)</li>
+          <li>Social (audience, creative refresh, pacing, frequency)</li>
+          <li>Reporting/Attribution (dashboards, MTA, incrementality)</li>
+          <li>CRM (segmentation, content, cadence, QA)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Value Pillars</h3>
+        <ul class="bullets">
+          <li><strong>Intelligence</strong> — diagnostics & predictive allocation.</li>
+          <li><strong>Performance</strong> — ROAS/LTV uplift in Search & Social.</li>
+          <li><strong>Efficiency</strong> — hours saved and hiring avoided.</li>
+          <li><strong>Speed</strong> — faster cycles and test velocity.</li>
+          <li><strong>Strategic Focus</strong> — human attention on high‑value work.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="num">4</div>
+  </section>
+
+  <!-- 5. Paid Media revenue engine (recognized Y1) -->
+  <section class="slide" id="s5">
+    <img class="tau-logo" alt="TAU" src="https://taums.ai/wp-content/uploads/2024/08/TAU_Logo-1.png" />
+    <div class="eyebrow">Revenue Engine</div>
+    <h2>Channel uplifts — Recognized (Y1 · Base)</h2>
+    <table aria-label="Channel uplifts">
+      <thead><tr><th>Channel</th><th>Spend Basis</th><th>Modeled Uplift</th><th>Recognized Value (Y1)</th></tr></thead>
+      <tbody>
+        <tr><td>Paid Search (in‑house)</td><td>$375M</td><td>+15% ROAS</td><td>$28.1M</td></tr>
+        <tr><td>Paid Social (in‑house)</td><td>$300M</td><td>+12% ROAS</td><td>$18.0M</td></tr>
+        <tr><td style="font-weight:700">Total</td><td></td><td></td><td style="font-weight:700">$46.1M</td></tr>
+      </tbody>
+    </table>
+    <p class="lead">Conservative uplifts reflect maturity 2 with realization controls; additional gains accrue in Y2–Y3 as maturity rises.</p>
+    <div class="num">5</div>
+  </section>
+
+  <!-- 6. Reporting & CRM value -->
+  <section class="slide" id="s6">
+    <img class="tau-logo" alt="TAU" src="https://taums.ai/wp-content/uploads/2024/08/TAU_Logo-1.png" />
+    <div class="eyebrow">Owned Growth</div>
+    <h2>Reporting & CRM — Recognized (Y1 · Base)</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>Reporting & Attribution</h3>
+        <ul class="bullets">
+          <li>Auto‑ETL, dashboards, anomaly detection, MTA + experiments.</li>
+          <li><strong>$4.0M</strong> recognized (analyst hours + faster budget moves).</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>CRM</h3>
+        <ul class="bullets">
+          <li>Segmentation, content assist, cadence governance, QA.</li>
+          <li><strong>$3.5M</strong> recognized (retention + team efficiency).</li>
+        </ul>
+      </div>
+    </div>
+    <p class="lead">Owned channel improvements also amplify paid efficiency via better audience/creative signals.</p>
+    <div class="num">6</div>
+  </section>
+
+  <!-- 7. Execution capacity (total hours saved) -->
+  <section class="slide" id="s7">
+    <img class="tau-logo" alt="TAU" src="https://taums.ai/wp-content/uploads/2024/08/TAU_Logo-1.png" />
+    <div class="eyebrow">Capacity & Efficiency</div>
+    <h2>Total Hours Saved — Where capacity appears</h2>
+    <table aria-label="Total hours saved">
+      <thead><tr><th>Function</th><th>Total Hours Saved (Y1)</th><th>Primary Automations</th></tr></thead>
+      <tbody>
+        <tr><td>Media & Paid Performance (Search/Social)</td><td>60,000</td><td>Build/trafficking; bid & budget ops; query mining; creative rotation</td></tr>
+        <tr><td>Creative (ad variants & QA)</td><td>50,000</td><td>GenAI ideation; variants; resizing; QA</td></tr>
+        <tr><td>CRM / Email</td><td>30,000</td><td>Segmentation; journey orchestration; copy assist; QA</td></tr>
+        <tr><td>Analytics & Data</td><td>40,000</td><td>ETL; dashboards; anomaly detection; MTA/experiments</td></tr>
+        <tr><td>Marketing Ops / Finance</td><td>7,000</td><td>Reconciliation; PO/IO checks; variance alerts</td></tr>
+        <tr><td>Compliance / Legal</td><td>3,000</td><td>Consent & claims checks; brand safety; audit trails</td></tr>
+        <tr><td style="font-weight:700">Total</td><td style="font-weight:700">190,000</td><td></td></tr>
+      </tbody>
+    </table>
+    <p class="lead">Monetization recognizes hours × loaded rate × realization (details in Appendix B). ~500 total FTE; 250 in scope.</p>
+    <div class="num">7</div>
+  </section>
+
+  <!-- 8. Funding plan (Year-1 enablement) -->
+  <section class="slide" id="s8">
+    <img class="tau-logo" alt="TAU" src="https://taums.ai/wp-content/uploads/2024/08/TAU_Logo-1.png" />
+    <div class="eyebrow">Funding Plan</div>
+    <h2>Year‑1 enablement — $2.0M (focused)</h2>
+    <table aria-label="Funding breakdown">
+      <thead><tr><th>Bucket</th><th>What’s in it</th><th>Y1 Cost</th></tr></thead>
+      <tbody>
+        <tr><td>LLM/API + orchestration + eval</td><td>Enterprise usage, prompt library, evaluation harness</td><td><strong>$0.30M</strong></td></tr>
+        <tr><td>Creative GenAI (lean)</td><td>Ad variants, resize, brand/claim QA</td><td><strong>$0.40M</strong></td></tr>
+        <tr><td>Insights fabric — light</td><td>Auto‑ETL, dashboards, MTA + experiment platform</td><td><strong>$0.50M</strong></td></tr>
+        <tr><td>Workflow automation</td><td>Search/Social bid‑budget ops; trafficking; creative rotation</td><td><strong>$0.50M</strong></td></tr>
+        <tr><td>Governance & security (lite)</td><td>PII controls; brand safety; audit</td><td><strong>$0.15M</strong></td></tr>
+        <tr><td>Training & adoption</td><td>Role re‑design; playbooks; certification</td><td><strong>$0.15M</strong></td></tr>
+        <tr><td style="font-weight:700">Total</td><td></td><td style="font-weight:700">$2.00M</td></tr>
+      </tbody>
+    </table>
+    <p class="foot">Uses existing Dell CDP/cloud/ad stack to minimize integration cost; vendors consolidated where possible.</p>
+    <div class="num">8</div>
+  </section>
+
+  <!-- 9. CFO Summary & Sensitivities -->
+  <section class="slide" id="s9">
+    <img class="tau-logo" alt="TAU" src="https://taums.ai/wp-content/uploads/2024/08/TAU_Logo-1.png" />
+    <div class="eyebrow">Financials</div>
+    <h2>CFO Summary — value, costs, sensitivity</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>Value Bands (Y1 Recognized)</h3>
+        <table>
+          <thead><tr><th>Scenario</th><th>Recognized</th></tr></thead>
+          <tbody>
+            <tr><td>Conservative</td><td>$35M</td></tr>
+            <tr><td><strong>Base</strong></td><td><strong>$58M</strong></td></tr>
+            <tr><td>Upside</td><td>$85M</td></tr>
+          </tbody>
+        </table>
+        <p class="lead">Year‑1 Cost: <strong>$2.0M</strong> → Payback: <strong>&lt; 1 month</strong> · ROI: <strong>28×</strong> (Base).</p>
+      </div>
+      <div class="card">
+        <h3>3‑Year View (maturity ramp)</h3>
+        <ul class="bullets">
+          <li>Realization improves with maturity: 0.50 → 0.70 → 0.90.</li>
+          <li>Recognized value trajectory: ~$58M → ~$81M → ~$104M.</li>
+          <li>NPV (10%): ~<strong>$205M</strong> (Base).</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot">Strict caps & overlap controls applied. Method in Appendix B.</div><div class="num">9</div>
+  </section>
+
+  <!-- 10. Evidence — why this is essential now -->
+  <section class="slide" id="s10">
+    <img class="tau-logo" alt="TAU" src="https://taums.ai/wp-content/uploads/2024/08/TAU_Logo-1.png" />
+    <div class="eyebrow">External Validation</div>
+    <h2>What leading marketers are proving at scale</h2>
+    <ul class="bullets" style="max-width:1220px">
+      <li><strong>P&G AI Factory:</strong> hundreds of millions in annual savings by standardising workflows and accelerating media decisions.</li>
+      <li><strong>Unilever:</strong> 55% lower creative cost, 65% faster turnaround via in‑house GenAI studio and disciplined guardrails.</li>
+      <li><strong>Coca‑Cola:</strong> double‑digit engagement lifts and material e‑commerce gains with AI‑accelerated creative/personalisation.</li>
+      <li><strong>Global complexity:</strong> Firms operating in 80–150 markets report AI is essential to maintain <em>consistent standards</em> and <em>comparable KPIs</em> across regions.</li>
+    </ul>
+    <p class="lead">AI is no longer optional for global teams — it is the only practical way to standardise quality and scale decisions across markets at speed.</p>
+    <div class="num">10</div>
+  </section>
+
+  <!-- 11. Roadmap (quarters) -->
+  <section class="slide" id="s11">
+    <img class="tau-logo" alt="TAU" src="https://taums.ai/wp-content/uploads/2024/08/TAU_Logo-1.png" />
+    <div class="eyebrow">Execution Plan</div>
+    <h2>Roadmap — from pilots to scale (Y1 → Y3)</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>Y1 (Q1–Q4)</h3>
+        <ul class="bullets">
+          <li>Q1: Insights fabric‑light, Search/Social agents live in 3 core markets; governance‑lite; training wave 1.</li>
+          <li>Q2: Expand to 10–15 markets; creative studio (ads) fully embedded; budget re‑allocation loop weekly.</li>
+          <li>Q3: Extend CRM automations; roll market diagnostics; training wave 2.</li>
+          <li>Q4: Add 20+ markets; harden reporting; prep programmatic pilots for Y2.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Y2–Y3</h3>
+        <ul class="bullets">
+          <li>Scale to 50–100 markets with standardised runbooks & QA.</li>
+          <li>Optional: Programmatic/CTV pilots → scale; consider MMM if complexity warrants.</li>
+          <li>Realization ramps to 0.70 (Y2) and 0.90 (Y3); cross‑market learning loops mature.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="num">11</div>
+  </section>
+
+  <!-- 12. Governance -->
+  <section class="slide" id="s12">
+    <img class="tau-logo" alt="TAU" src="https://taums.ai/wp-content/uploads/2024/08/TAU_Logo-1.png" />
+    <div class="eyebrow">Governance & Risk</div>
+    <h2>Guardrails for speed at scale</h2>
+    <ul class="bullets" style="max-width:1220px">
+      <li><strong>Data governance & privacy:</strong> consent, provenance, access controls, retention policy.</li>
+      <li><strong>Explainability & bias checks:</strong> human‑in‑the‑loop for sensitive outputs; audit trails.</li>
+      <li><strong>Brand safety & claims:</strong> automated QA with exception handling.</li>
+      <li><strong>Ops design:</strong> standard SOPs per channel; escalations; role design for editors/prompters/analysts.</li>
+    </ul>
+    <div class="num">12</div>
+  </section>
+
+  <!-- 13. Appendix A — Assumptions -->
+  <section class="slide" id="s13">
+    <img class="tau-logo" alt="TAU" src="https://taums.ai/wp-content/uploads/2024/08/TAU_Logo-1.png" />
+    <div class="eyebrow">Appendix A</div>
+    <h2>Assumptions (CMO‑ready)</h2>
+    <ul class="bullets" style="max-width:1220px">
+      <li><strong>Operating model:</strong> Search & Social fully in‑house; Programmatic/CTV deferred; MediaCom supports other channels as needed.</li>
+      <li><strong>North‑Star KPI:</strong> Revenue growth; balanced B2B/B2C weighting.</li>
+      <li><strong>Data posture:</strong> Strong 1P data; CDP live.</li>
+      <li><strong>Scale:</strong> ~500 marketing FTE; <strong>250 impacted</strong> by this program; avg loaded cost $100k.</li>
+      <li><strong>Spend context:</strong> Working assumption ~$1.5B; channel mix emphasis on Search/Social.</li>
+      <li><strong>AI maturity:</strong> 2 (pilots); realization Y1=0.50, Y2=0.70, Y3=0.90.</li>
+      <li><strong>Controls:</strong> ≤40% per‑pillar uplift; 25% portfolio cap; TAU task mapping prevents double‑counting.</li>
+    </ul>
+    <div class="num">13</div>
+  </section>
+
+  <!-- 14. Appendix B — Methodology & derivations -->
+  <section class="slide" id="s14">
+    <img class="tau-logo" alt="TAU" src="https://taums.ai/wp-content/uploads/2024/08/TAU_Logo-1.png" />
+    <div class="eyebrow">Appendix B</div>
+    <h2>Methodology & derivations</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>Valuation formulas</h3>
+        <ul class="bullets">
+          <li><strong>Efficiency (time):</strong> Total hours saved × loaded rate × realization.</li>
+          <li><strong>Effectiveness (ROI):</strong> Channel spend × uplift % × realization.</li>
+          <li><strong>Risk avoided:</strong> Expected annual loss × reduction %.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Key derivations</h3>
+        <ul class="bullets">
+          <li><strong>Hours → FTE equivalent:</strong> 190,000 ÷ 2,700 ≈ ~70 FTE capacity (incl. holidays/meetings).</li>
+          <li><strong>Paid Media credits:</strong> Creative‑driven performance uplift credited to Paid Media; creative time savings stay in Creative.</li>
+          <li><strong>Rounding & caps:</strong> Conservative rounding; ≤40% pillar cap; 25% portfolio cap.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot">Baselines: TAU task time studies; mappings per TAU taxonomy; finance view uses recognized value (post‑realization).</p>
+    <div class="num">14</div>
+  </section>
+
+  <!-- 15. Appendix C — TAU task mapping summary -->
+  <section class="slide" id="s15">
+    <img class="tau-logo" alt="TAU" src="https://taums.ai/wp-content/uploads/2024/08/TAU_Logo-1.png" />
+    <div class="eyebrow">Appendix C</div>
+    <h2>TAU task mapping (Layer‑2/3)</h2>
+    <table>
+      <thead><tr><th>Pillar</th><th>Layer‑2 Sub‑category</th><th>Representative Layer‑3 Tasks</th></tr></thead>
+      <tbody>
+        <tr><td>Strategy & Planning</td><td>Media Planning · Budget Allocation · Forecasting · Human+AI Resourcing</td><td>Strategy Dev; Audience Segmentation; Reporting & Insights; Data Analysis/Modeling</td></tr>
+        <tr><td>Operating Model</td><td>Partner Mgmt · Financial Ops · Comms & Briefing · Process · Training</td><td>Vendor Negotiation; Budget Stewardship; Platform Setup/Trafficking; Optimisation; Privacy & Compliance; GenAI Prompting</td></tr>
+        <tr><td>Reporting & Data</td><td>Reporting · Measurement · Audience/Segmentation · Data Governance · Advanced Analytics</td><td>Reporting & Insights; Data Analysis/Modeling; Attribution; Synthetic Data; Testing & Incrementality</td></tr>
+        <tr><td>Creative & Content</td><td>Asset Production · Design · DAM · Messaging Optimisation · UX/CRO</td><td>Content Creation; GenAI Prompting; Platform Setup/Trafficking; Optimisation</td></tr>
+        <tr><td>CRM, Owned & Earned</td><td>CRM/Email · SEO · Web Content · Social · PR</td><td>Content Creation; Reporting & Insights; Audience Segmentation; Privacy & Compliance</td></tr>
+        <tr><td>Paid Media</td><td>Search · Social · Programmatic · CTV · DOOH · Audio · Affiliate</td><td>Media Buying; Platform Setup/Trafficking; Optimisation; Vendor Negotiation; Data Analysis/Modeling</td></tr>
+      </tbody>
+    </table>
+    <div class="num">15</div>
+  </section>
+
+</body>
+</html>
+
+
